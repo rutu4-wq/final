@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Surprise!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffe4ec;
+      text-align: center;
+      padding: 50px;
+    }
+    .gif-container img {
+      max-width: 300px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff9ce5, #ffc0cb);
+      color: white;
+      padding: 15px 30px;
+      margin: 10px;
+      border-radius: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(255,105,180,0.3);
+      text-decoration: none;
+      transition: transform 0.2s ease;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+    #secondGif {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>🎉 Surprise 🎉</h2>
+  <div class="gif-container">
+    <!-- First GIF -->
+    <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWpnNmZrbmZmNDJjMG5yaHpyczd5bWQ5anR6ZjZqM2lzbzFta2VqbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ed1FaePDtIjlz2tunv/giphy.gif" alt="Birthday GIF">
+  </div>
+
+  <!-- First button -->
+  <button class="btn" onclick="showSecondGif()">I see you awake… just for me, right?👀</button>
+
+  <!-- Second GIF (hidden initially) -->
+  <div id="secondGif">
+    <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" alt="Birthday Wish GIF">
+    <br>
+    <!-- Second button -->
+    <a href="https://rutu4-wq.github.io/bbbb/" class="btn">it’s your birthday… I’m allowed to be extra 😏✨</a>
+  </div>
+
+  <script>
+    function showSecondGif() {
+      document.getElementById('secondGif').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
